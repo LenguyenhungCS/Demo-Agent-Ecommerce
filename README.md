@@ -4,7 +4,8 @@
 ### 1. Clone or download the project
 
 ```bash
-cd https://github.com/vandat2614/SemIS.git
+git clone https://github.com/LenguyenhungCS/Demo-Agent-Ecommerce.git
+cd Demo-Agent-Ecommerce
 ```
 
 ### 2. Create a virtual environment
