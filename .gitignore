@@ -1,0 +1,13 @@
+tempCodeRunnerFile.py
+*.pyc
+__pycache__/
+
+*.ipynb
+
+# Database files
+shop.db
+*.db
+
+# Virtual environment
+/venv
+venv/
